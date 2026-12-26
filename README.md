@@ -1,4 +1,5 @@
-#Personal blog
-##Coming soon
+# Personal blog
+
+Coming soon
 ---
 Copyright, 2026
